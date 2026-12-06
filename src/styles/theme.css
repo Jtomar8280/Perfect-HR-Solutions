@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  /* Core Brand Colours */
+  --color-brand-navy: #10264A;
+  --color-brand-navy-deep: #0B1B36;
+  --color-brand-blue: #1D4E89;
+  --color-brand-blue-soft: #EBF1F8;
+  --color-brand-gold: #D7A52A;
+  --color-brand-gold-hover: #C1911E;
+  --color-brand-gold-soft: #FBF4E2;
+  --color-brand-white: #FFFFFF;
+  --color-brand-light: #F3F6FA;
+  --color-brand-ink: #17212F;
+  --color-brand-muted: #516075;
+  --color-brand-border: #DCE3EE;
+
+  /* Typography Families */
+  --font-heading: "Manrope", "Inter", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+
+  /* Shadows */
+  --shadow-subtle: 0 1px 2px 0 rgba(16, 38, 74, 0.05);
+  --shadow-card: 0 6px 24px -6px rgba(16, 38, 74, 0.08), 0 2px 6px -1px rgba(16, 38, 74, 0.04);
+  --shadow-card-hover: 0 18px 38px -12px rgba(16, 38, 74, 0.16), 0 4px 12px -2px rgba(16, 38, 74, 0.06);
+  --shadow-elevated: 0 24px 48px -14px rgba(11, 27, 54, 0.22);
+  --shadow-nav: 0 8px 30px -10px rgba(16, 38, 74, 0.12);
+
+  /* Border Radius */
+  --radius-card: 1rem;
+  --radius-panel: 1.25rem;
+}
+
+:root {
+  /* Brand Colours */
+  --brand-navy: #10264A;
+  --brand-navy-deep: #0B1B36;
+  --brand-blue: #1D4E89;
+  --brand-blue-soft: #EBF1F8;
+  --brand-gold: #D7A52A;
+  --brand-gold-hover: #C1911E;
+  --brand-gold-soft: #FBF4E2;
+  --brand-white: #FFFFFF;
+  --brand-light: #F3F6FA;
+  --brand-ink: #17212F;
+  --brand-muted: #516075;
+  --brand-border: #DCE3EE;
+  --brand-danger: #B91C1C;
+  --brand-success: #15803D;
+
+  /* Typography */
+  --font-heading: "Manrope", "Inter", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+
+  --text-display: clamp(2.125rem, 3.6vw, 3.375rem);
+  --text-h1: clamp(1.875rem, 3vw, 2.75rem);
+  --text-h2: clamp(1.5rem, 2.3vw, 2.25rem);
+  --text-h3: clamp(1.1875rem, 1.5vw, 1.375rem);
+  --text-h4: 1.0625rem;
+  --text-lead: clamp(1.0625rem, 1.2vw, 1.1875rem);
+  --text-body: 1rem;
+  --text-sm: 0.875rem;
+  --text-label: 0.75rem;
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.28;
+  --leading-relaxed: 1.65;
+
+  /* Spacing */
+  --space-section-sm: 3.5rem;
+  --space-section-md: 5rem;
+  --space-section-lg: 6.5rem;
+  --space-card: 1.75rem;
+  --space-card-lg: 2.25rem;
+  --space-grid-gap: 1.5rem;
+
+  /* Border Radius */
+  --radius-xs: 0.375rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-subtle: 0 1px 2px 0 rgba(16, 38, 74, 0.05);
+  --shadow-card: 0 6px 24px -6px rgba(16, 38, 74, 0.08), 0 2px 6px -1px rgba(16, 38, 74, 0.04);
+  --shadow-card-hover: 0 18px 38px -12px rgba(16, 38, 74, 0.16), 0 4px 12px -2px rgba(16, 38, 74, 0.06);
+  --shadow-elevated: 0 24px 48px -14px rgba(11, 27, 54, 0.22);
+  --shadow-nav: 0 8px 30px -10px rgba(16, 38, 74, 0.12);
+
+  /* Container Widths */
+  --container-sm: 48rem;
+  --container-md: 64rem;
+  --container-lg: 75rem;
+  --container-xl: 80rem;
+
+  /* Responsive Breakpoints (Reference Tokens) */
+  --bp-sm: 640px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1280px;
+  --bp-2xl: 1440px;
+}
